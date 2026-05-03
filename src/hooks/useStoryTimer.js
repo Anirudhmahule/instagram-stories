@@ -1,68 +1,54 @@
-import { useState, useEffect, useRef, useCallback } from 'react'
+import { useState, useEffect, useRef } from 'react'
 
-const STORY_DURATION = 5000 // 5 seconds
+const STORY_DURATION = 5000
 
-export function useStoryTimer({ onComplete, isPaused, isReady }) {
+export function useStoryTimer({ onComplete, isPaused, isReady, storyKey }) {
   const [progress, setProgress] = useState(0)
-  const animationFrameRef = useRef(null)
-  const startTimeRef = useRef(null)
-  const pausedAtRef = useRef(0)
+  const intervalRef = useRef(null)
+  const elapsedRef = useRef(0)
+  const lastTickRef = useRef(null)
 
-  const reset = useCallback(() => {
-    setProgress(0)
-    pausedAtRef.current = 0
-    startTimeRef.current = null
-    if (animationFrameRef.current) {
-      cancelAnimationFrame(animationFrameRef.current)
-      animationFrameRef.current = null
+  const clearTimer = () => {
+    if (intervalRef.current) {
+      clearInterval(intervalRef.current)
+      intervalRef.current = null
     }
-  }, [])
+  }
 
+  // Reset everything when story changes
   useEffect(() => {
-    // Don't start if not ready or paused
+    clearTimer()
+    setProgress(0)
+    elapsedRef.current = 0
+    lastTickRef.current = null
+  }, [storyKey])
+
+  // Run timer when ready and not paused
+  useEffect(() => {
     if (!isReady || isPaused) {
-      if (isPaused && animationFrameRef.current) {
-        cancelAnimationFrame(animationFrameRef.current)
-        animationFrameRef.current = null
-        pausedAtRef.current = Date.now() - startTimeRef.current
-      }
+      clearTimer()
       return
     }
 
-    // Initialize start time
-    if (startTimeRef.current === null) {
-      startTimeRef.current = Date.now() - pausedAtRef.current
-    } else {
-      startTimeRef.current = Date.now() - pausedAtRef.current
-    }
+    lastTickRef.current = Date.now()
 
-    const animate = () => {
+    intervalRef.current = setInterval(() => {
       const now = Date.now()
-      const elapsed = now - startTimeRef.current
-      const newProgress = Math.min((elapsed / STORY_DURATION) * 100, 100)
+      const delta = now - lastTickRef.current
+      lastTickRef.current = now
+      elapsedRef.current += delta
 
+      const newProgress = Math.min((elapsedRef.current / STORY_DURATION) * 100, 100)
       setProgress(newProgress)
 
       if (newProgress >= 100) {
-        if (animationFrameRef.current) {
-          cancelAnimationFrame(animationFrameRef.current)
-          animationFrameRef.current = null
-        }
+        clearTimer()
         onComplete()
-      } else {
-        animationFrameRef.current = requestAnimationFrame(animate)
       }
-    }
+    }, 50)
 
-    animationFrameRef.current = requestAnimationFrame(animate)
+    return clearTimer
+  }, [isReady, isPaused, storyKey, onComplete])
 
-    return () => {
-      if (animationFrameRef.current) {
-        cancelAnimationFrame(animationFrameRef.current)
-        animationFrameRef.current = null
-      }
-    }
-  }, [isReady, isPaused, onComplete])
-
-  return { progress, reset }
+  return { progress }
 }

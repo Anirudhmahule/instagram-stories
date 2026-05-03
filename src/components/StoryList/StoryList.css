@@ -1,53 +1,96 @@
-.story-list-container {
+.story-list-wrapper {
+    position: relative;
     background-color: #fff;
-    border: 1px solid #dbdbdb;
-    border-radius: 8px;
-    margin: 20px auto;
-    max-width: 600px;
-    overflow: hidden;
+    border-bottom: 1px solid #dbdbdb;
+    padding: 12px 0;
 }
 
 .story-list {
     display: flex;
     gap: 16px;
-    padding: 16px;
+    padding: 4px 16px;
     overflow-x: auto;
     overflow-y: hidden;
     scroll-behavior: smooth;
     -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
 }
 
 .story-list::-webkit-scrollbar {
-    height: 6px;
+    display: none;
 }
 
-.story-list::-webkit-scrollbar-track {
-    background: #f1f1f1;
+/* Fade edge + arrow overlay */
+.story-scroll-btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 10;
+    width: 26px;
+    height: 26px;
+    border-radius: 50%;
+    background: #fff;
+    border: 1px solid #dbdbdb;
+    box-shadow: 0 1px 6px rgba(0, 0, 0, 0.18);
+    color: #262626;
+    font-size: 18px;
+    font-weight: 300;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    padding: 0;
+    transition: box-shadow 0.15s ease;
+    line-height: 1;
 }
 
-.story-list::-webkit-scrollbar-thumb {
-    background: #888;
-    border-radius: 3px;
+.story-scroll-btn:hover {
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.25);
 }
 
-.story-list::-webkit-scrollbar-thumb:hover {
-    background: #555;
+.story-scroll-btn--left {
+    left: 6px;
+}
+
+.story-scroll-btn--right {
+    right: 6px;
+}
+
+/* Fade gradient on edges when arrows are visible */
+.story-list-wrapper::before,
+.story-list-wrapper::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    width: 48px;
+    z-index: 5;
+    pointer-events: none;
+}
+
+.story-list-wrapper.can-scroll-left::before {
+    left: 0;
+    background: linear-gradient(to right, rgba(255, 255, 255, 0.9), transparent);
+}
+
+.story-list-wrapper.can-scroll-right::after {
+    right: 0;
+    background: linear-gradient(to left, rgba(255, 255, 255, 0.9), transparent);
 }
 
 @media (max-width: 768px) {
-    .story-list-container {
-        margin: 0;
-        border-radius: 0;
-        border-left: none;
-        border-right: none;
+    .story-scroll-btn {
+        display: none;
+    }
+
+    .story-list-wrapper::before,
+    .story-list-wrapper::after {
+        display: none;
     }
 
     .story-list {
-        padding: 12px;
+        padding: 4px 12px;
         gap: 12px;
-    }
-
-    .story-list::-webkit-scrollbar {
-        display: none;
     }
 }
