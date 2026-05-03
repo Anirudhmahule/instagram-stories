@@ -1,0 +1,53 @@
+.story-list-container {
+    background-color: #fff;
+    border: 1px solid #dbdbdb;
+    border-radius: 8px;
+    margin: 20px auto;
+    max-width: 600px;
+    overflow: hidden;
+}
+
+.story-list {
+    display: flex;
+    gap: 16px;
+    padding: 16px;
+    overflow-x: auto;
+    overflow-y: hidden;
+    scroll-behavior: smooth;
+    -webkit-overflow-scrolling: touch;
+}
+
+.story-list::-webkit-scrollbar {
+    height: 6px;
+}
+
+.story-list::-webkit-scrollbar-track {
+    background: #f1f1f1;
+}
+
+.story-list::-webkit-scrollbar-thumb {
+    background: #888;
+    border-radius: 3px;
+}
+
+.story-list::-webkit-scrollbar-thumb:hover {
+    background: #555;
+}
+
+@media (max-width: 768px) {
+    .story-list-container {
+        margin: 0;
+        border-radius: 0;
+        border-left: none;
+        border-right: none;
+    }
+
+    .story-list {
+        padding: 12px;
+        gap: 12px;
+    }
+
+    .story-list::-webkit-scrollbar {
+        display: none;
+    }
+}

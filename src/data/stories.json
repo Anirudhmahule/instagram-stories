@@ -1,0 +1,287 @@
+[
+    {
+        "id": 1,
+        "username": "travel_explorer",
+        "avatar": "https://i.pravatar.cc/150?img=1",
+        "stories": [
+            {
+                "id": 101,
+                "image": "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=800&h=1200&fit=crop",
+                "timestamp": "2h ago"
+            },
+            {
+                "id": 102,
+                "image": "https://images.unsplash.com/photo-1469474968028-56623f02e42e?w=800&h=1200&fit=crop",
+                "timestamp": "3h ago"
+            },
+            {
+                "id": 103,
+                "image": "https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=800&h=1200&fit=crop",
+                "timestamp": "5h ago"
+            }
+        ]
+    },
+    {
+        "id": 2,
+        "username": "foodie_life",
+        "avatar": "https://i.pravatar.cc/150?img=2",
+        "stories": [
+            {
+                "id": 201,
+                "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=800&h=1200&fit=crop",
+                "timestamp": "1h ago"
+            },
+            {
+                "id": 202,
+                "image": "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=800&h=1200&fit=crop",
+                "timestamp": "4h ago"
+            }
+        ]
+    },
+    {
+        "id": 3,
+        "username": "fitness_guru",
+        "avatar": "https://i.pravatar.cc/150?img=3",
+        "stories": [
+            {
+                "id": 301,
+                "image": "https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=800&h=1200&fit=crop",
+                "timestamp": "30m ago"
+            },
+            {
+                "id": 302,
+                "image": "https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?w=800&h=1200&fit=crop",
+                "timestamp": "2h ago"
+            },
+            {
+                "id": 303,
+                "image": "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=800&h=1200&fit=crop",
+                "timestamp": "6h ago"
+            }
+        ]
+    },
+    {
+        "id": 4,
+        "username": "tech_daily",
+        "avatar": "https://i.pravatar.cc/150?img=4",
+        "stories": [
+            {
+                "id": 401,
+                "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=800&h=1200&fit=crop",
+                "timestamp": "1h ago"
+            }
+        ]
+    },
+    {
+        "id": 5,
+        "username": "art_studio",
+        "avatar": "https://i.pravatar.cc/150?img=5",
+        "stories": [
+            {
+                "id": 501,
+                "image": "https://images.unsplash.com/photo-1460661419201-fd4cecdf8a8b?w=800&h=1200&fit=crop",
+                "timestamp": "45m ago"
+            },
+            {
+                "id": 502,
+                "image": "https://images.unsplash.com/photo-1513364776144-60967b0f800f?w=800&h=1200&fit=crop",
+                "timestamp": "3h ago"
+            }
+        ]
+    },
+    {
+        "id": 6,
+        "username": "nature_lover",
+        "avatar": "https://i.pravatar.cc/150?img=6",
+        "stories": [
+            {
+                "id": 601,
+                "image": "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=800&h=1200&fit=crop",
+                "timestamp": "20m ago"
+            },
+            {
+                "id": 602,
+                "image": "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?w=800&h=1200&fit=crop",
+                "timestamp": "1h ago"
+            },
+            {
+                "id": 603,
+                "image": "https://images.unsplash.com/photo-1426604966848-d7adac402bff?w=800&h=1200&fit=crop",
+                "timestamp": "4h ago"
+            }
+        ]
+    },
+    {
+        "id": 7,
+        "username": "coffee_addict",
+        "avatar": "https://i.pravatar.cc/150?img=7",
+        "stories": [
+            {
+                "id": 701,
+                "image": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=800&h=1200&fit=crop",
+                "timestamp": "15m ago"
+            },
+            {
+                "id": 702,
+                "image": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=800&h=1200&fit=crop",
+                "timestamp": "2h ago"
+            }
+        ]
+    },
+    {
+        "id": 8,
+        "username": "urban_explorer",
+        "avatar": "https://i.pravatar.cc/150?img=8",
+        "stories": [
+            {
+                "id": 801,
+                "image": "https://images.unsplash.com/photo-1480714378408-67cf0d13bc1b?w=800&h=1200&fit=crop",
+                "timestamp": "10m ago"
+            },
+            {
+                "id": 802,
+                "image": "https://images.unsplash.com/photo-1449824913935-59a10b8d2000?w=800&h=1200&fit=crop",
+                "timestamp": "1h ago"
+            },
+            {
+                "id": 803,
+                "image": "https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?w=800&h=1200&fit=crop",
+                "timestamp": "3h ago"
+            }
+        ]
+    },
+    {
+        "id": 9,
+        "username": "beach_vibes",
+        "avatar": "https://i.pravatar.cc/150?img=9",
+        "stories": [
+            {
+                "id": 901,
+                "image": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800&h=1200&fit=crop",
+                "timestamp": "25m ago"
+            },
+            {
+                "id": 902,
+                "image": "https://images.unsplash.com/photo-1505142468610-359e7d316be0?w=800&h=1200&fit=crop",
+                "timestamp": "2h ago"
+            }
+        ]
+    },
+    {
+        "id": 10,
+        "username": "music_lover",
+        "avatar": "https://i.pravatar.cc/150?img=10",
+        "stories": [
+            {
+                "id": 1001,
+                "image": "https://images.unsplash.com/photo-1511379938547-c1f69419868d?w=800&h=1200&fit=crop",
+                "timestamp": "5m ago"
+            },
+            {
+                "id": 1002,
+                "image": "https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?w=800&h=1200&fit=crop",
+                "timestamp": "1h ago"
+            },
+            {
+                "id": 1003,
+                "image": "https://images.unsplash.com/photo-1514320291840-2e0a9bf2a9ae?w=800&h=1200&fit=crop",
+                "timestamp": "5h ago"
+            }
+        ]
+    },
+    {
+        "id": 11,
+        "username": "pet_paradise",
+        "avatar": "https://i.pravatar.cc/150?img=11",
+        "stories": [
+            {
+                "id": 1101,
+                "image": "https://images.unsplash.com/photo-1450778869180-41d0601e046e?w=800&h=1200&fit=crop",
+                "timestamp": "40m ago"
+            },
+            {
+                "id": 1102,
+                "image": "https://images.unsplash.com/photo-1415369629372-26f2fe60c467?w=800&h=1200&fit=crop",
+                "timestamp": "3h ago"
+            }
+        ]
+    },
+    {
+        "id": 12,
+        "username": "fashion_forward",
+        "avatar": "https://i.pravatar.cc/150?img=12",
+        "stories": [
+            {
+                "id": 1201,
+                "image": "https://images.unsplash.com/photo-1483985988355-763728e1935b?w=800&h=1200&fit=crop",
+                "timestamp": "12m ago"
+            },
+            {
+                "id": 1202,
+                "image": "https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=800&h=1200&fit=crop",
+                "timestamp": "2h ago"
+            },
+            {
+                "id": 1203,
+                "image": "https://images.unsplash.com/photo-1445205170230-053b83016050?w=800&h=1200&fit=crop",
+                "timestamp": "4h ago"
+            }
+        ]
+    },
+    {
+        "id": 13,
+        "username": "book_worm",
+        "avatar": "https://i.pravatar.cc/150?img=13",
+        "stories": [
+            {
+                "id": 1301,
+                "image": "https://images.unsplash.com/photo-1481627834876-b7833e8f5570?w=800&h=1200&fit=crop",
+                "timestamp": "35m ago"
+            },
+            {
+                "id": 1302,
+                "image": "https://images.unsplash.com/photo-1512820790803-83ca734da794?w=800&h=1200&fit=crop",
+                "timestamp": "3h ago"
+            }
+        ]
+    },
+    {
+        "id": 14,
+        "username": "adventure_seeker",
+        "avatar": "https://i.pravatar.cc/150?img=14",
+        "stories": [
+            {
+                "id": 1401,
+                "image": "https://images.unsplash.com/photo-1551632811-561732d1e306?w=800&h=1200&fit=crop",
+                "timestamp": "8m ago"
+            },
+            {
+                "id": 1402,
+                "image": "https://images.unsplash.com/photo-1454496522488-7a8e488e8606?w=800&h=1200&fit=crop",
+                "timestamp": "1h ago"
+            },
+            {
+                "id": 1403,
+                "image": "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=800&h=1200&fit=crop",
+                "timestamp": "6h ago"
+            }
+        ]
+    },
+    {
+        "id": 15,
+        "username": "sunset_chaser",
+        "avatar": "https://i.pravatar.cc/150?img=15",
+        "stories": [
+            {
+                "id": 1501,
+                "image": "https://images.unsplash.com/photo-1495616811223-4d98c6e9c869?w=800&h=1200&fit=crop",
+                "timestamp": "18m ago"
+            },
+            {
+                "id": 1502,
+                "image": "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=800&h=1200&fit=crop",
+                "timestamp": "2h ago"
+            }
+        ]
+    }
+]
